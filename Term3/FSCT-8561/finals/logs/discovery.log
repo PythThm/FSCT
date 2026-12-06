@@ -1,0 +1,18 @@
+=== 2026-11-26T16:21:32 scan 127.0.0.1 5040-5060 args='-sT -sV' ===
+127.0.0.1:5050/tcp open service=mmcc version=-
+127.0.0.1:5050 readiness: evidence service ready (TLSv1.3)
+RESULT: evidence service at 127.0.0.1:5050
+=== 2026-11-30T00:12:40 scan 127.0.0.1 5040-5060 args='-sT -sV' ===
+127.0.0.1:5050/tcp open service=mmcc version=-
+127.0.0.1:5050 readiness: evidence service ready (TLSv1.3)
+RESULT: evidence service at 127.0.0.1:5050
+=== 2026-11-30T00:15:31 scan 127.0.0.1 5040-5060 args='-sT -sV' ===
+RESULT: evidence service unavailable
+=== 2026-11-30T00:21:04 scan 127.0.0.1 5055-5055 args='-sT -sV' ===
+127.0.0.1:5055/tcp open service=http version=SimpleHTTPServer 0.6
+127.0.0.1:5055 readiness: open, but not the evidence service (SSLError)
+RESULT: evidence service unavailable
+=== 2026-11-30T00:59:22 scan 127.0.0.1 5040-5060 args='-sT -sV' ===
+127.0.0.1:5050/tcp open service=mmcc version=-
+127.0.0.1:5050 readiness: evidence service ready (TLSv1.3)
+RESULT: evidence service at 127.0.0.1:5050
