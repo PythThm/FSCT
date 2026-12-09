@@ -1,0 +1,35 @@
+This assignment will test your forensic and report crafting skills. All the results of the tasks ahead of you will be added to a manually crafted report, which will be submitted in PDF format. 
+
+The report will detail every step of your investigation, and should be well crafted and outlined, both visually and forensically, with screenshots and explanations, and understood by both experienced investigators and non-technical personnel.
+
+ 
+
+    Download the Wes Mantooth.35 Image.
+    Export the following folder to your desktop: Users/Wes Mantooth/Documents.
+    How many files (hidden and existing) are in the exported item? (add to the report).
+    Create a list with the hash values of the data exported (txt format) - attach to the report.
+    Look into the registry files of the image, and find the OS version and the install date of the system (add a screenshot to the report)
+    From the registry files, add the details of the users, and their respective RID and SID numbers to the report.
+    From the registry files, find at least one USB device connected and add this information to the report
+    Find the following items and export them out for further analysis:
+
+    Prefetch files            
+    IE cache and browsing history databases
+    Firefox cache and browsing history
+    Using NirSoft and other tools we covered, extract the information from the items above, and add it to the report.
+
+ 
+
+  9. Review the timeline of the events in Wes Mantooth.35 image. Select 2 days where you see a lot of user activity. 
+
+Create a report outlining that activity (high-level overview only) and add it to your report.
+
+ 
+
+Your report should be a well-crafted document (Doc file that can be converted to PDF for submission). Keep it organized, with dedicated sections for each question, and screenshots.
+
+Late submissions are not accepted.
+
+This is an individual project, and any similarities in submissions will be questioned. 
+
+Please name the report: lastname_firstname_finalreport.pdf
