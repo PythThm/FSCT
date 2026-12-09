@@ -1,0 +1,10 @@
+{
+  "users": {
+    "alice": {
+      "salt": "0155dc307a0ac8c050f81f65bb1a9df5",
+      "iterations": 600000,
+      "hash": "a075a3aa008abb182dc9ca8e14f8bf1c0d80ba2f1cc4aeebce90feef66a8e9d8",
+      "totp_secret": "AM77D3ODK4LKLZKDPPUUQD4CL6HXBMDF"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+cryptography
+pyotp
+pillow
+stepic
+python-nmap
